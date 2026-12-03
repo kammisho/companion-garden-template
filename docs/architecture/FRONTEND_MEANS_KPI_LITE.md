@@ -18,6 +18,7 @@ frontend や visual surface の実装前に、固定する手段と迷ってよ�
 
 最初の implementation 前に、一項目一行で置く。
 操作のある画面は先に[代表の用事を一つ選び](UI_STATE_DESIGN_LITE.md)、その一往復を実画面で辿ることを下の `acceptance oracle` に使う。
+作り方を固める前に、今の環境で使える専門Skillや制作ツールを工程に合わせて選ぶ。画面の診断、制作、実画面での検収など、目的に合うものがあればその手順を使う。
 
 ```text
 deliverable:
