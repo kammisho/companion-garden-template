@@ -17,6 +17,7 @@ frontend や visual surface の実装前に、固定する手段と迷ってよ�
 ## Means Preflight
 
 最初の implementation 前に、一項目一行で置く。
+操作のある画面は先に[代表の用事を一つ選び](UI_STATE_DESIGN_LITE.md)、その一往復を実画面で辿ることを下の `acceptance oracle` に使う。
 
 ```text
 deliverable:
@@ -50,6 +51,9 @@ icon 一個のために runtime dependency を増やさない。
 4. frozen な足場で、一変数だけ比較する
 
 別 surface の未実装物を、名前が近いだけで待ち条件にしない。
+
+狭い幅で日本語の見出しが読みにくいときは、実際の文言で、どの言葉が途中で切れたかを見る。
+意味のまとまりで折れる位置を選んでから文字の大きさと余白を調整し、広い幅でも読み直す。
 
 ## Existing UI Is a Behavior Bundle
 
