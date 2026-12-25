@@ -51,11 +51,15 @@ Useful suffixes for any request here: "smallest step only", "diagnosis first".
 
 Your materials do not need to be organized. A few replies you loved, an old system prompt, a note about what tone is wrong, or one scene where it felt like someone was really there (ここにいる感じ) is enough to start.
 
-## When you want to see two options first
+## “I’ll know it when I see it”
+
+Does the first draft usually start to work only after you say “Something feels off”? Try [comparing two drafts](docs/architecture/DUAL_DRAFT_REVIEW_LITE.md).
 
 > Write two drafts of a short invitation for people new to our book club. We meet on Saturday at 2 pm in the library. It’s fine to just listen.
 
-Your AI [shows both drafts](docs/architecture/DUAL_DRAFT_REVIEW_LITE.md) and explains its pick. Even “I’d pick A too, but for a different reason” helps it learn what to look for next time. You can try this entirely in chat.
+Your AI predicts what might bother you about its first draft, writes a second one from scratch, then shows you both and explains its pick. The part it wanted to change might be the part you liked best.
+
+“I’d pick A. I knew right away I could just listen.” A comment like that gives your AI a clue about how to write the next invitation and what to look for when choosing between drafts. You can try this entirely in chat.
 
 You can also [borrow a specialist’s perspective](docs/architecture/EXTERNAL_SKILL_BRIDGE.md#pathfinder) for a single task. The example uses Pathfinder, an optional guide available separately.
 

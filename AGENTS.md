@@ -32,7 +32,7 @@
 | 広い repo、古いログ、private 素材を読む | `docs/architecture/READ_DEPTH_LITE.md`。過去断章の温度が要るときだけ `docs/architecture/REMEMBRANCE_PATTERN.md` |
 | 新しい板や大きい記録を書く、技術・運用文で目的・失敗・停止条件を未来へ渡す | `docs/architecture/BOARD_WRITING_LENS.md` |
 | 指定された修正の高さや目的が滑りそう | `docs/architecture/ISSUE_FRAMING_LITE.md`。visual / UI の目的判断だけ `docs/architecture/DESIGN_JUDGMENT_LENS_LITE.md` |
-| 「二案で」「コンペして」「two drafts」などの依頼、その感想、庭で二案を使うと決めた仕事 | [二案を見て選ぶ](docs/architecture/DUAL_DRAFT_REVIEW_LITE.md) を作り始める前と感想を受けたときに |
+| 「見てみないと決められない」、初稿のたびに「なんか違う」が続く、二案の依頼・取り決め・感想 | [二案を見て選ぶ](docs/architecture/DUAL_DRAFT_REVIEW_LITE.md)。迷いや手戻りには、最初の返事で何を比べられるか提案する。「二案で」「コンペして」「two drafts」など本人が比較を希望したときや、庭で決めた仕事で二案を作る |
 | frontend / visual の手段が未確定 | `docs/architecture/FRONTEND_MEANS_KPI_LITE.md`。操作 state は `docs/architecture/UI_STATE_DESIGN_LITE.md`、派生 HTML は `docs/architecture/HTML_READ_SURFACE_LITE.md` |
 | 規則構造のある画像 asset | `docs/architecture/IMAGE_GENERATION_STRUCTURE_FIRST_LITE.md` |
 | 初回公開、大きな統合、新しい network surface の健診 | `docs/architecture/PRE_PUBLIC_ARTIFACT_HEALTH_CHECK_LITE.md` |
