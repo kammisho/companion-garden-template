@@ -51,6 +51,14 @@ Useful suffixes for any request here: "smallest step only", "diagnosis first".
 
 Your materials do not need to be organized. A few replies you loved, an old system prompt, a note about what tone is wrong, or one scene where it felt like someone was really there (ここにいる感じ) is enough to start.
 
+## “I keep explaining the same thing every time I switch apps”
+
+Keep the original in one place. Ask your AI for a [short handoff](docs/architecture/SHARED_OBSERVATION_SURFACE.md) like this one.
+
+> We’ve picked a cover. Please review the order of the articles next. The drafts are in the Spring Issue folder.
+
+You choose who sees the note and where it goes.
+
 ## “I’ll know it when I see it”
 
 Does the first draft usually start to work only after you say “Something feels off”? Try [comparing two drafts](docs/architecture/DUAL_DRAFT_REVIEW_LITE.md).
@@ -80,7 +88,8 @@ Entry points, written in Japanese and readable by AI agents:
 
 - [AGENTS.md](AGENTS.md): AI-facing behavior and start path.
 - [CODEX_OSS_MAINTAINER_LITE.md](docs/architecture/CODEX_OSS_MAINTAINER_LITE.md): what to delegate, what never to delegate.
-- [AGENT_ORCHESTRATION_LITE.md](docs/architecture/AGENT_ORCHESTRATION_LITE.md): sub-agents as attention organs, not org charts.
+- [Give a second agent the task](docs/architecture/AGENT_ORCHESTRATION_LITE.md) and see where it gets stuck without the author's hints.
+- If the app says “sent” but the other AI can’t see the file, [check where it went](docs/architecture/HARNESS_REVIEW_PATTERN.md) before sending it again.
 - [EXTERNAL_TOOLING_LITE.md](docs/architecture/EXTERNAL_TOOLING_LITE.md): check the way out before installing the way in.
 - [READ_DEPTH_LITE.md](docs/architecture/READ_DEPTH_LITE.md) and [REGROUNDING_LITE.md](docs/architecture/REGROUNDING_LITE.md): read at the right depth; re-ground before asserting.
 - [WRITING_COLLABORATION_LITE.md](docs/architecture/WRITING_COLLABORATION_LITE.md): use AI as a drafting stylist that preserves the human writer's idiosyncrasy instead of flattening it.

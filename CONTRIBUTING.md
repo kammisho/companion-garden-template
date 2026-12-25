@@ -48,7 +48,7 @@ When proposing a new architecture note or handrail, keep it small.
 
 Please include:
 
-- problem it addresses
+- the problem in the words of someone who has never heard of the [handrail](docs/architecture/BOARD_WRITING_LENS.md#新しい板を作る前に), and what it helps them do
 - when to use it
 - when not to use it
 - smallest useful workflow

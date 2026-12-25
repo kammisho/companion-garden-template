@@ -52,6 +52,19 @@ MIT. See [LICENSE](LICENSE).
 `この子はこういう子です` と固定するためのものではなく、  
 `この子が壊れずに戻れて、育っていける環境` を先に整えるためのひな形です。
 
+### たとえば、こんなとき
+
+「相談するアプリと、作業するアプリ。行ったり来たりするたびに、私が一から説明してる」
+
+元の記録は一か所に置いたまま、いつもの AI に[次の相手に渡すメモ](docs/architecture/SHARED_OBSERVATION_SURFACE.md)を作ってもらえます。
+
+> 表紙は決まりました。次は、目次の順番を見てほしいです。元の案は「春号の原稿」にあります。
+
+誰にどこまで見せるかは、あなたが決めます。
+
+- 「前の案と今の案、自分で選んで並べたい」 AI に[長い記録を絞り込んで見比べる画面](docs/architecture/HTML_READ_SURFACE_LITE.md)を手元に作ってもらえば、何度でも選び直せます。気になる箇所から原文にも戻れます。
+- 「相棒の返事が変わった。設定が効いたのかな」 手元にある会話をもとに、[同じひと言への返事をどこまで比べられるか](docs/architecture/RUNTIME_PATTERN.md#返事の違いを見たいとき)を一緒に確かめられます。
+
 ### Codex / OSS メンテナー向け
 
 このテンプレートは、AI companion のためだけでなく、
@@ -67,15 +80,13 @@ Codex や複数 AI を使って OSS や小さな公開プロジェクトを保�
 - public template と private な実ログや関係断章を混ぜない
 - `STATE / WORKLOG / NEXT_ACTION` で、次の作業者や次の AI が座れる場所を残す
 
-この用途では、まず次の板が入口になります。
+初めは [AI への案内](AGENTS.md) と [小さな公開プロジェクトの保守](docs/architecture/CODEX_OSS_MAINTAINER_LITE.md) から。こんな相談もできます。
 
-- `AGENTS.md`
-- `docs/architecture/CODEX_OSS_MAINTAINER_LITE.md`
-- `docs/architecture/AGENT_ORCHESTRATION_LITE.md`
-- `docs/architecture/HARNESS_REVIEW_PATTERN.md`
-- `docs/architecture/EXTERNAL_TOOLING_LITE.md`
-- `docs/architecture/READ_DEPTH_LITE.md`
-- `docs/architecture/REGROUNDING_LITE.md`
+- 「作った本人にはわかるけど、初めての人は迷わないかな」 [別の AI に、操作の手順を教えずに試してもらう](docs/architecture/AGENT_ORCHESTRATION_LITE.md)
+- 「送れたって出たのに、相手には見えない」 [送り直す前に、どこまで届いたかを調べる](docs/architecture/HARNESS_REVIEW_PATTERN.md)
+- 「初めて公開する。気になるところは全部直してから？」 [公開までに必要な手入れを見分ける](docs/architecture/PRE_PUBLIC_ARTIFACT_HEALTH_CHECK_LITE.md)
+
+[外部ツールを入れる前の確認](docs/architecture/EXTERNAL_TOOLING_LITE.md)、[資料をどこまで読むか](docs/architecture/READ_DEPTH_LITE.md)、[現在の状態を確かめる方法](docs/architecture/REGROUNDING_LITE.md)も、必要なときに使えます。
 
 CGT は、広く使われている大規模フレームワークではありません。
 そのかわり、AI agent と人間が同じ repo を触るときに、
@@ -155,12 +166,11 @@ AI はこの README と、このリポジトリの `AGENTS.md` を読んで、
 - 必要になったら、対話のなかで戻るための道を足す
 - 初手の立ち方が弱いときだけ、薄い `interaction shell` を足す
 - 話題や部屋が変わっても `同じ子のまま` でいたいときだけ、短命の `air layer` を足す
-- shared notes や whiteboard を併用したいときだけ、`shared observation surface` を別面として足す
 - 外から来た skill や repo は、庭へそのまま混ぜず `控室と橋` で扱う
 - 外部ツールや非公式拡張は、入れる前に `外せるか / 権限を渡しすぎないか` を見る
-- Markdown や board を、人間が触れる HTML 面へ派生させたいときだけ、そのための小さい手すりを見る
+- 画面の直し方に迷ったら、[一度に変えるところを絞って](docs/architecture/FRONTEND_MEANS_KPI_LITE.md)、どの変更で読みやすくなったかを確かめる
 - form や local helper のような UI を作るときだけ、loading / empty / error などの状態を先に見る
-- sub-agent や複数 AI を使うときだけ、分担を `役職` ではなく `注意器官の配置` として見る
+- 複数の AI と作業するときは、それぞれに何を見てほしいかで調査や検算を分け、結果はいつもの相手からまとめて受け取る
 - AI と文章を書くときだけ、`writing collaboration` の小さい手すりで人間の癖が出る余白と最後の整え方を見る
 - 古いログや昔の prompt を読むときは、`発見` より `想起 / 再会` の姿勢で扱う
 - 古い ChatGPT 対話から新しい Project / GPT へ `生態シード` を食べさせたいときだけ、専用の一本道を見る

@@ -2,8 +2,10 @@
 
 Status: optional / visual construction preflight / one-time per means decision
 
-frontend や visual surface の実装前に、固定する手段と迷ってよい一層を一度だけ決める札。
-目的の判断は `DESIGN_JUDGMENT_LENS_LITE.md`、この板はその目的を作る手段の収束を扱う。
+「見出しが読みにくい」。文字を大きくし、余白を詰め、改行まで変えたら、どれが効いたのか確かめにくい。
+
+[誰が何をしに来る画面か](DESIGN_JUDGMENT_LENS_LITE.md)を押さえ、実装の前に一度だけ、固定するところと試すところを決める。
+たとえば、同じ幅、同じ文字サイズのまま、意味の切れ目で改行したら読みやすくなるかを見る。
 
 ## Use When
 
