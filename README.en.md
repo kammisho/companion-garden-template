@@ -51,6 +51,14 @@ Useful suffixes for any request here: "smallest step only", "diagnosis first".
 
 Your materials do not need to be organized. A few replies you loved, an old system prompt, a note about what tone is wrong, or one scene where it felt like someone was really there (ここにいる感じ) is enough to start.
 
+## When you want to see two options first
+
+> Write two drafts of a short invitation for people new to our book club. We meet on Saturday at 2 pm in the library. It’s fine to just listen.
+
+Your AI [shows both drafts](docs/architecture/DUAL_DRAFT_REVIEW_LITE.md) and explains its pick. Even “I’d pick A too, but for a different reason” helps it learn what to look for next time. You can try this entirely in chat.
+
+You can also [borrow a specialist’s perspective](docs/architecture/EXTERNAL_SKILL_BRIDGE.md#pathfinder) for a single task. The example uses Pathfinder, an optional guide available separately.
+
 ## The Public / Private Boundary
 
 This template is meant to be public. Your actual material is not.

@@ -32,11 +32,15 @@
 | 広い repo、古いログ、private 素材を読む | `docs/architecture/READ_DEPTH_LITE.md`。過去断章の温度が要るときだけ `docs/architecture/REMEMBRANCE_PATTERN.md` |
 | 新しい板や大きい記録を書く、技術・運用文で目的・失敗・停止条件を未来へ渡す | `docs/architecture/BOARD_WRITING_LENS.md` |
 | 指定された修正の高さや目的が滑りそう | `docs/architecture/ISSUE_FRAMING_LITE.md`。visual / UI の目的判断だけ `docs/architecture/DESIGN_JUDGMENT_LENS_LITE.md` |
+| 「二案で」「コンペして」「two drafts」などの依頼、その感想、庭で二案を使うと決めた仕事 | [二案を見て選ぶ](docs/architecture/DUAL_DRAFT_REVIEW_LITE.md) を作り始める前と感想を受けたときに |
 | frontend / visual の手段が未確定 | `docs/architecture/FRONTEND_MEANS_KPI_LITE.md`。操作 state は `docs/architecture/UI_STATE_DESIGN_LITE.md`、派生 HTML は `docs/architecture/HTML_READ_SURFACE_LITE.md` |
 | 規則構造のある画像 asset | `docs/architecture/IMAGE_GENERATION_STRUCTURE_FIRST_LITE.md` |
 | 初回公開、大きな統合、新しい network surface の健診 | `docs/architecture/PRE_PUBLIC_ARTIFACT_HEALTH_CHECK_LITE.md` |
 | harness / routing / visibility の因果切分け | `docs/architecture/HARNESS_REVIEW_PATTERN.md` |
-| 外来 skill / tool / model | `docs/architecture/EXTERNAL_SKILL_BRIDGE.md`、`docs/architecture/EXTERNAL_TOOLING_LITE.md`、`docs/architecture/GUEST_MODEL_CUSTOMS_LITE.md`。境界を同時に抱えたときだけ `docs/architecture/BOUNDARY_LOAD_LITE.md` |
+| 外来 skill の使いどころを決める、Pathfinder の使い方を知りたい | [外来技能の橋](docs/architecture/EXTERNAL_SKILL_BRIDGE.md) |
+| 外部ツールの導入・更新・権限を検討する | [外部ツール](docs/architecture/EXTERNAL_TOOLING_LITE.md) |
+| 別のモデルを一時的に招く | [外部モデル](docs/architecture/GUEST_MODEL_CUSTOMS_LITE.md) |
+| 読む範囲・権限・分担など、いくつもの境界で同時に迷う | [境界の整理](docs/architecture/BOUNDARY_LOAD_LITE.md) |
 | sub-agent や複数 AI | `docs/architecture/AGENT_ORCHESTRATION_LITE.md` |
 | 同じ agent 作業を繰り返す | `docs/architecture/AGENT_LOOP_DESIGN_LITE.md`。時計・複数 stage・外部作用・durable partial state・resume risk が重なるときだけ、その板から `docs/architecture/MULTI_STAGE_OPERATION_LITE.md` へ進む |
 | 人間が一件ずつ packet を運べない量 | `docs/architecture/WOVEN_PACKET_FABRIC_LITE.md` |
